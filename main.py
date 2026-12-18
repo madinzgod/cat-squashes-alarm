@@ -1,13 +1,13 @@
 """World's Worst Alarm Clock: Wake the Cat.
 
-The gag in one frame: the alarm clock is ringing with everything it
-has, and nobody can hear it. A huge chubby orange tabby sits up in
-bed at sunrise, eyes serenely closed in a smug blissful smile, calmly
-holding both bells of the red twin-bell clock shut with its front
-paws. The clock strains until its cheeks puff out red, eyes squeezed
-shut, whole body sparking and vibrating with trapped ringing. Serene
-cat, exploding clock: the world's worst alarm, silenced by hand. No
-text anywhere; the contrast reads instantly at any thumbnail size.
+The gag in one frame: the cat ate the alarm clock and went back to
+sleep. A huge chubby orange tabby lies blissfully on its back at
+sunrise, eyes closed in a smug satisfied smile, paws resting on its
+enormous round belly -- and pressed visibly through the cream belly
+fur is the swallowed twin-bell clock: bell bumps on top, dot-marked
+face bulging out, muffled vibration lines around the belly. It is
+still ringing in there. He does not care. No text anywhere; the
+belly-clock reads instantly at any thumbnail size.
 
 The entry image ships beside this file as entry.jpg (1024x1024 JPEG).
 Running the program validates the image and writes it, whole and
@@ -62,7 +62,7 @@ def main():
     print(
         f"wrote {TARGET}: {len(data)} bytes, {size[0]}x{size[1]} JPEG "
         f"({len(data) / MAX_BYTES:.1%} of the 1 MiB cap); "
-        "the clock strains, the cat silences it"
+        "the clock rings inside, the cat digests it"
     )
 
 
