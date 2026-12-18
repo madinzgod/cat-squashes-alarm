@@ -1,14 +1,14 @@
 """World's Worst Alarm Clock: Wake the Cat.
 
-The gag in one frame: the alarm is ringing on his own head and he
-still will not wake up. An extreme close-up of a huge chubby orange
-tabby's blissful sleeping face fills the frame at sunrise, chin on
-its paws on a blue pillow, smug smile, eyes shut. Tilted on top of
-its head like a silly nightcap, a red twin-bell alarm clock rings at
-full power: bells shaking with sparks and motion lines, cheeks
-puffed red, eyes squeezed shut, straining with everything it has.
-Serene giant face, furious little clock. No text anywhere; both
-expressions read instantly at any thumbnail size.
+The gag in one frame: the alarm clock's desperate ringing is just a
+free spa treatment. A huge chubby orange tabby lies blissfully in
+bed at sunrise like at a luxury spa, cucumber slices over its closed
+eyes, smug ecstatic smile, chin on paws, while a red twin-bell alarm
+clock rings at full power against its side: bells shaking, cheeks
+puffed red, eyes squeezed shut straining, vibration waves rippling
+through the cat's fur like a massage machine. He is not waking up;
+he is being pampered. No text anywhere; both expressions read
+instantly at any thumbnail size.
 
 The entry image ships beside this file as entry.jpg (1024x1024 JPEG).
 Running the program validates the image and writes it, whole and
@@ -63,7 +63,7 @@ def main():
     print(
         f"wrote {TARGET}: {len(data)} bytes, {size[0]}x{size[1]} JPEG "
         f"({len(data) / MAX_BYTES:.1%} of the 1 MiB cap); "
-        "the clock rings on his head, he sleeps through it"
+        "the clock rings, he gets a spa massage"
     )
 
 
