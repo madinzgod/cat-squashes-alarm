@@ -1,14 +1,18 @@
 """World's Worst Alarm Clock: Wake the Cat.
 
-The gag in one frame: the alarm clock's desperate ringing is just a
-free spa treatment. A huge chubby orange tabby lies blissfully in
-bed at sunrise like at a luxury spa, cucumber slices over its closed
-eyes, smug ecstatic smile, chin on paws, while a red twin-bell alarm
-clock rings at full power against its side: bells shaking, cheeks
-puffed red, eyes squeezed shut straining, vibration waves rippling
-through the cat's fur like a massage machine. He is not waking up;
-he is being pampered. No text anywhere; both expressions read
-instantly at any thumbnail size.
+The gag in one frame, at maximum thumbnail size: the alarm clock's
+desperate ringing is just a free spa treatment. An extreme close-up
+of a huge chubby orange tabby fills the frame, chin on crossed paws
+on a blue pillow, blissful smile, a fresh green cucumber slice over
+each closed eye like a luxury spa guest. Perched on top of his head,
+a red twin-bell alarm clock rings violently: bells shaking, cheeks
+puffed red, eyes squeezed shut straining, frown deepening. Every
+vibration just massages his head. He is not waking up; he is being
+pampered, and the clock knows it is losing. The harder it rings,
+the better the massage: the world's worst alarm clock has become
+the world's best spa therapist. No text anywhere; the calm
+green-and-orange face against the raging red clock reads instantly
+at any size.
 
 The entry image ships beside this file as entry.jpg (1024x1024 JPEG).
 Running the program validates the image and writes it, whole and
@@ -63,7 +67,7 @@ def main():
     print(
         f"wrote {TARGET}: {len(data)} bytes, {size[0]}x{size[1]} JPEG "
         f"({len(data) / MAX_BYTES:.1%} of the 1 MiB cap); "
-        "the clock rings, he gets a spa massage"
+        "the clock rings on his head, he gets a spa massage"
     )
 
 
